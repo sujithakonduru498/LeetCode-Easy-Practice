@@ -1,0 +1,3 @@
+result1 :: 2
+result2 :: 1
+result3 :: 4
